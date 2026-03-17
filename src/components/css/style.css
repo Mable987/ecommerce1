@@ -1,0 +1,277 @@
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    background:#111827;
+    color:white;
+}
+
+.logo h2{
+    color:#22c55e;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+}
+
+.nav-links a:hover{
+    color:#22c55e;
+}
+.home{
+    text-align:center;
+}
+
+/* Hero section */
+
+.hero{
+    height:60vh;
+    background:linear-gradient(to right,#1f2937,#111827);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:42px;
+}
+
+.hero p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+.shop-btn{
+    padding:10px 25px;
+    border:none;
+    background:#22c55e;
+    color:white;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.shop-btn:hover{
+    background:#16a34a;
+}
+
+/* Info section */
+
+.home-info{
+    padding:60px 20px;
+}
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+.feature{
+    width:250px;
+    border:1px solid #ddd;
+    padding:20px;
+    border-radius:10px;
+}
+.about-page{
+    padding:60px 10%;
+}
+
+.about-container{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.about-image img{
+    width:350px;
+    border-radius:10px;
+}
+
+.about-content{
+    max-width:500px;
+}
+
+.about-content h1{
+    margin-bottom:15px;
+}
+
+.about-content p{
+    margin-bottom:10px;
+    color:#555;
+}
+
+.about-features{
+    margin-top:20px;
+}
+
+.feature-box{
+    background:#f4f4f4;
+    padding:15px;
+    margin-top:10px;
+    border-radius:8px;
+}
+.services-page{
+    padding:60px 10%;
+    text-align:center;
+}
+
+.services-title{
+    margin-bottom:40px;
+}
+
+.services-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+    gap:25px;
+}
+
+.service-card{
+    padding:20px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+.products-page{
+    padding:40px;
+    text-align:center;
+}
+
+.products-grid{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.product-card{
+    border:1px solid #ddd;
+    padding:15px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-5px);
+}
+
+.product-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.product-card h3{
+    margin:10px 0;
+}
+
+.product-card button{
+    padding:8px 15px;
+    background:#22c55e;
+    border:none;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.product-card button:hover{
+    background:#16a34a;
+}
+.contact-section{
+    padding:60px 10%;
+    text-align:center;
+}
+
+.contact-container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+.contact-info{
+    max-width:300px;
+}
+
+.contact-form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    width:300px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:5px;
+}
+
+.contact-form textarea{
+    height:100px;
+}
+
+.contact-form button{
+    padding:10px;
+    background:#22c55e;
+    border:none;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:#16a34a;
+}
+.footer{
+    background:#111827;
+    color:white;
+    padding:40px 10% 20px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.footer-section{
+    max-width:250px;
+}
+
+.footer-section h3{
+    margin-bottom:10px;
+}
+
+.footer-section p{
+    margin:5px 0;
+    color:#cbd5e1;
+}
+
+.footer-bottom{
+    text-align:center;
+    margin-top:30px;
+    border-top:1px solid #374151;
+    padding-top:10px;
+    font-size:14px;
+}
